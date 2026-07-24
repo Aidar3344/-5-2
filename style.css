@@ -1,0 +1,73 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+footer {
+  padding: 70px 50px;
+  background: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.banana {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.banana .banan {
+  width: 290px;
+}
+.banana .logo {
+  width: 150px;
+  margin: 0 auto;
+}
+
+.center {
+  display: flex;
+  gap: 35px;
+}
+.center a {
+  text-decoration: none;
+  color: #ae1332;
+  font-size: 14px;
+  font-weight: 400;
+  transition: 0.3s;
+}
+.center a:hover {
+  color: #7f0f24;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+.right img {
+  width: 44px;
+  cursor: pointer;
+}
+.right p {
+  margin: 0;
+  color: #ae1332;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.right .social {
+  display: flex;
+  gap: 12px;
+}
+.right .address p {
+  margin: 0;
+}
+
+/*# sourceMappingURL=style.css.map */
